@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Triangle Design | 三角設計</title>
+
+<!-- 引入現代幾何英文字體與思源黑體 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+<header class="navbar">
+	<div class="nav-container">
+		<a href="#" class="nav-logo">
+      <img src="images/logo.png" alt="Summit Design Logo" />
+      <span class="logo-text">TRIANGLE</span>
+    </a>
+		<nav class="nav-group nav-center">
+			<a href="#what-new" class="nav-link">WHAT NEW</a>
+			<a href="#profile" class="nav-link">PROFILE</a>
+			<a href="#service" class="nav-link">SERVICE</a>
+			<a href="#contact" class="nav-link">CONTACT</a>
+		</nav>
+		<nav class="nav-group nav-desktop-cta">
+			<a href="#" class="nav-right" target="_blank">GALLERY</a>
+		</nav>
+
+    <!-- 手機版漢堡選單按鈕 -->
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+	</div>
+  <!-- 頂部閱讀進度光條 -->
+  <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+  <!-- 手機版下拉選單 -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#what-new" class="mobile-link">WHAT NEW</a>
+    <a href="#profile" class="mobile-link">PROFILE</a>
+    <a href="#service" class="mobile-link">SERVICE</a>
+    <a href="#contact" class="mobile-link">CONTACT</a>
+    <a href="#" class="nav-right mobile-cta" target="_blank">GALLERY</a>
+  </div>
+</header>
+
+<main>
+<section class="hero-section">
+	<video class="hero-video-bg" autoplay loop muted playsinline poster="images/sky-poster.jpg">
+    <source src="images/sky-video.mp4" type="video/mp4" />
+  </video>
+
+  <!-- 深色漸層遮罩 -->
+  <div class="hero-overlay"></div>
+  <!-- 背後的大型半透明水印文字 (支援視差滾動) -->
+  <div class="hero-watermark" id="heroWatermark">TRIANGLE<br>DESIGN</div>
+
+  <!-- Hero 內容容器 (鏡頭對焦進場) -->
+  <div class="hero-content">
+    <div class="hero-logo-wrapper hero-anim" style="--delay: 0.1s;">
+      <img src="images/logo.png" alt="Triangle Design House" class="hero-logo" />
+    </div>
+
+    <h1 class="hero-title hero-anim" style="--delay: 0.3s;">
+      CREATIVE <img src="images/Plus.png" alt="+" class="title-plus-icon"> TECHNOLOGY
+    </h1>
+    <p class="hero-description hero-anim" style="--delay: 0.45s;">
+      CREATIVE VISUAL INTEGRATION & DIGITAL EXPERIENCE STUDIO
+    </p>
+
+    <div class="hero-actions hero-anim" style="--delay: 0.6s;">
+      <a href="#" class="btn-primary magnetic-btn" target="_blank">CUSTOMER ACCESS AREA</a>
+    </div>
+  </div>
+</section>
+	
+<!-- 最新作品與產品展示區 -->
+<section class="showcase-section" id="what-new">
+  <div class="showcase-container">
+    <div class="section-header anim-title">
+      <span class="section-tag">ARTWORK & TECHNOLOGY</span>
+      <h2 class="section-title">WHAT NEW</h2>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- 作品 1 (大卡片 - 遮罩揭幕動態) -->
+      <div class="showcase-card card-large anim-curtain" style="--stagger: 0s;">
+        <div class="image-wrapper">
+          <img src="images/FEATURED-3.png" alt="包裝設計">
+          <div class="card-overlay">
+            <span class="card-category">NEW ARTWORK</span>
+            <h3 class="card-title">包裝設計</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 作品 2 -->
+      <div class="showcase-card anim-curtain" style="--stagger: 0.12s;">
+        <div class="image-wrapper">
+          <img src="images/FEATURED-4.png" alt="數位廣告">
+          <div class="card-overlay">
+            <span class="card-category">DIGITAL MEDIA</span>
+            <h3 class="card-title">數位廣告</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 作品 3 -->
+      <div class="showcase-card anim-curtain" style="--stagger: 0.2s;">
+        <div class="image-wrapper">
+          <img src="images/FEATURED-2.png" alt="eDM">
+          <div class="card-overlay">
+            <span class="card-category">MARKETING</span>
+            <h3 class="card-title">eDM</h3>
+          </div>
+        </div>
+      </div>
+		
+      <!-- 產品 1 (大卡片) -->
+      <div class="showcase-card card-large anim-curtain" style="--stagger: 0.3s;">
+        <div class="image-wrapper">
+          <img src="images/FEATURED-1.png" alt="網頁製作 / 設計">
+          <div class="card-overlay">
+            <span class="card-category">NEW TECHNOLOGY</span>
+            <h3 class="card-title">網頁製作 / 設計</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+	
+<!-- 公司文字介紹與中英文切換區 -->
+<section class="about-section" id="profile">
+  <div class="about-container">
+    
+    <div class="about-header anim-title">
+      <span class="section-tag">COMPANY PROFILE</span>
+      <h2 class="section-title">ABOUT TRIANGLE</h2>
+      
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="switchLanguage('zh', this)">中文</button>
+        <span class="lang-divider">/</span>
+        <button class="lang-btn" onclick="switchLanguage('en', this)">EN</button>
+      </div>
+    </div>
+
+    <!-- 中央向外展開的結構線條 -->
+    <div class="animated-divider anim-line"></div>
+
+    <!-- 中文內容版面 -->
+    <div class="about-content lang-content active anim-fade-split" id="content-zh">
+      <div class="about-grid">
+        <div class="about-col">
+          <span class="about-col-label">01 / HERITAGE & SERVICES</span>
+          <p>三角設計成立於一九九六年，現有四位專職設計師，多位兼職設計師〈文案撰寫、網頁程式設計〉。本公司有多年的服務經驗並與專業攝影，會場規劃，多國語言翻譯及印刷製版廠配合。</p>
+          <p class="mt-paragraph">目前爲客戶提供的服務有：3D動畫、互動多媒體、產品3D實境 (VR技術)、網站設計及網頁技術開發並協助從事網站企劃、Flash Demo、eDM設計、系統UI設計，各項平面設計：企業視覺識別、產品型錄、展場海報、雜誌廣告、年報、月曆、賀卡、彩盒包裝設計等。</p>
+        </div>
+        <div class="about-col">
+          <span class="about-col-label">02 / EVOLUTION & VISION</span>
+          <p>本公司過去十七年來一直專注於專業設計領域，由於媒體的型態一直在推陳出新和眾多新興表現方式的開發，因此本公司一直致力於開發新的設計領域和媒體表現技術，以期了解新的科技型態及當代流行的趨勢與大眾的美感喜好。</p>
+          <p class="mt-paragraph">所以本公司提供客戶：多樣化的設計服務、專業的設計品質及良好的客戶設計溝通討論等，因此歷經各大產業客戶的考驗與磨練，累積相當豐富的設計經驗及良好的客戶關係。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 英文內容版面 -->
+    <div class="about-content lang-content" id="content-en">
+      <div class="about-grid">
+        <div class="about-col">
+          <span class="about-col-label">01 / HERITAGE & SERVICES</span>
+          <p>Established in 1996, Triangle Design currently has four full-time designers and several part-time designers (copywriters, web programmers). Our company has many years of service experience and collaborates with professional photographers, event planners, multilingual translators, and printing and plate-making plants.</p>
+          <p class="mt-paragraph">Currently, the services we provide to our clients include: 3D animation, interactive multimedia, product 3D virtual reality (VR technology), website design and web technology development, as well as assistance with website planning, Flash demos, eDM design, system UI design, and various graphic design projects such as corporate visual identity, product catalogs, exhibition posters, magazine advertisements, annual reports, calendars, greeting cards, and color box packaging design.</p>
+        </div>
+        <div class="about-col">
+          <span class="about-col-label">02 / EVOLUTION & VISION</span>
+          <p>For the past seventeen years, our company has focused on the professional design field. As media formats are constantly evolving and new forms of expression are being developed, our company has been committed to developing new design fields and media expression technologies in order to understand new technological forms, contemporary popular trends and styles, and the aesthetic preferences of the public.</p>
+          <p class="mt-paragraph">Therefore, our company provides clients with diversified design services, professional design quality, and excellent client design communication and discussion. As a result, we have been tested and honed by clients from various industries, accumulating considerable design experience and good client relationships.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+	
+<!-- SERVICE 服務項目區塊 (階梯進場 + 游標聚光燈) -->
+<section class="services-section" id="service">
+  <div class="services-container">
+    <div class="section-header anim-title">
+      <span class="section-tag">WHAT WE DO</span>
+      <h2 class="section-title">SERVICE</h2>
+      <p class="section-subtitle">提供多樣化的設計服務與專業品質，滿足各大產業需求</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card spotlight-card anim-step" style="--stagger: 0s;">
+        <div class="service-icon">01</div>
+        <h3 class="service-title">網頁設計與開發</h3>
+        <p class="service-desc">專注於現代 RWD 響應式網站建置、系統 UI 介面規劃、網站企劃與 eDM 設計。</p>
+        <ul class="service-list">
+          <li>Corporate Website</li>
+          <li>UI / UX Interface Design</li>
+          <li>Front-end Development</li>
+        </ul>
+      </div>
+
+      <div class="service-card spotlight-card anim-step" style="--stagger: 0.15s;">
+        <div class="service-icon">02</div>
+        <h3 class="service-title">3D 動畫與多媒體</h3>
+        <p class="service-desc">運用最新 3D 與 VR 技術，打造沉浸式產品實境體驗與互動多媒體展示。</p>
+        <ul class="service-list">
+          <li>3D Animation & Rendering</li>
+          <li>Interactive Multimedia</li>
+          <li>VR Product Showcase</li>
+        </ul>
+      </div>
+
+      <div class="service-card spotlight-card anim-step" style="--stagger: 0.3s;">
+        <div class="service-icon">03</div>
+        <h3 class="service-title">平面與企業識別</h3>
+        <p class="service-desc">從 VI 視覺系統建立到展場海報、包裝設計，提供全面性的品牌視覺整合。</p>
+        <ul class="service-list">
+          <li>Brand VI & CIS System</li>
+          <li>Poster & Magazine Ads</li>
+          <li>Packaging & Catalog</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+	
+<!-- CONTACT 聯絡我們區塊 (簡潔大卡片 + 一鍵寫信) -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <div class="contact-banner spotlight-card anim-curtain" style="--stagger: 0s;">
+      <!-- 背景圖片與深色漸層遮罩 -->
+      <div class="contact-bg-image" style="background-image: url('images/sky-poster.jpg');"></div>
+      <div class="contact-bg-overlay"></div>
+
+      <!-- 大框內部文字與按鈕 -->
+      <div class="contact-banner-content">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="section-title">CONTACT US</h2>
+        <p class="contact-desc">
+          無論您有新的設計專案需求，或是想了解更多服務細節，歡迎隨時與我們聯繫。
+        </p>
+
+        <!-- 電話、傳真、地點等簡潔資訊列 -->
+        <div class="contact-details-row">
+          <div class="detail-pill">
+            <span class="detail-label">TEL</span>
+            <a href="tel:035641234" class="detail-value">03-123 4567</a>
+          </div>
+          <div class="detail-pill">
+            <span class="detail-label">FAX</span>
+            <span class="detail-value">03-7654 321</span>
+          </div>
+          <div class="detail-pill">
+            <span class="detail-label">LOCATION</span>
+            <span class="detail-value">新竹市（三角有限公司）</span>
+          </div>
+        </div>
+
+        <!-- 一鍵跳轉 Email 寫信按鈕 -->
+        <div class="contact-cta-group">
+          <a href="mailto:triangle.design@gmail.com?subject=設計專案諮詢%20-%20Triangle%20Design" class="btn-primary">
+            SEND EMAIL / 立即寫信聯繫
+          </a>
+          <span class="contact-email-hint">triangle.design@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+	<div class="footer-text">
+		<p>COPYRIGHT @ 2026 BY TRIANGLE DESIGN HOUSE. ALL RIGHT RESERVED 三角有限公司</p>
+	</div>
+</footer>
+
+<button id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top">
+  ↑ TOP
+</button>
+	
+<script src="js/version1use.js"></script>
+</body>
+</html>
